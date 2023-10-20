@@ -4,6 +4,23 @@ Below we've addressed some of the common questions about IDS Deployment Scenario
 
 ---
 
+# Table of Contents
+1. [Frequently Asked Questions](#frequently-asked-questions)
+2. [What is an IDS deployment scenario?](#what-is-an-ids-deployment-scenario)
+3. [What could be considered as an IDS deployment scenario?](#what-could-be-considered-as-an-ids-deployment-scenario)
+4. [What are the possible ways to create an IDS deployment scenario?](#what-are-the-possible-ways-to-create-an-ids-deployment-scenario)
+5. [Is an IDS deployment scenario just about implementing solutions where all components comply with IDS standard?](#is-an-ids-deployment-scenario-just-about-implementing-solutions-where-all-components-comply-with-ids-standard)
+6. [What is the importance of sharing IDS deployment scenarios?](#what-is-the-importance-of-sharing-ids-deployment-scenarios)
+7. [How can I share a deployment scenario?](#how-can-i-share-a-deployment-scenario)
+8. [How can IDS deployment scenarios help in ensuring consistent and efficient deployment of IDS-compliant components?](#how-can-ids-deployment-scenarios-help-in-ensuring-consistent-and-efficient-deployment-of-ids-compliant-components)
+9. [Why is documentation important in an IDS deployment scenario?](#why-is-documentation-important-in-an-ids-deployment-scenario)
+10. [What should I do if I encounter an issue while implementing an IDS deployment scenario?](#what-should-i-do-if-i-encounter-an-issue-while-implementing-an-ids-deployment-scenario)
+11. [What are the key considerations for selecting an appropriate IDS deployment scenario for my data space implementation?](#what-are-the-key-considerations-for-selecting-an-appropriate-ids-deployment-scenario-for-my-data-space-implementation)
+12. [How can I ensure that the IDS deployment scenario I choose is compliant with the International Data Spaces (IDS) standards?](#how-can-i-ensure-that-the-ids-deployment-scenario-i-choose-is-compliant-with-the-international-data-spaces-ids-standards)
+13. [What is the difference between an IDS deployment scenario and an IDS testbed?](#what-is-the-difference-between-an-ids-deployment-scenario-and-an-ids-testbed)
+
+---
+
 # What is an IDS deployment scenario?
 An IDS deployment scenario is a description of the steps and processes involved in delivering a component or a set of components to end-users. It outlines the various stages of deployment, from development and testing to release and optionally maintenance. The scenario typically includes information on the prerequisites (such as hardware and software requirements), configuration settings, and any necessary third-party integrations. It also includes details on the deployment environment, such as whether it will be installed on-premises or in the cloud, and how the system will be monitored and supported once it is live. A deployment scenario helps ensure that the deployment process is consistent, easily repeatable, reusable and efficient, and that the system is deployed in a way that meets the needs of end-users.
 
